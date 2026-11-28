@@ -159,6 +159,19 @@
       .cards { grid-template-columns: 1fr; }
       section { padding: 55px 7%; }
     }
+  
+    .words-section { padding: 0; background: var(--cream); }
+    .words-heading { background: #722F42; color: #FFF8F3; padding: 75px 7% 58px; }
+    .words-heading .eyebrow { color: #F3DFE2; }
+    .words-heading .section-heading { color: #FFF8F3; margin-bottom: 14px; }
+    .words-tagline { color: #F3DFE2; font-family: Georgia, serif; font-size: clamp(22px, 3vw, 30px); font-style: italic; margin-bottom: 18px; }
+    .words-topics { color: #FFF8F3; font-size: 12px; letter-spacing: 1px; }
+    .words-intro { background: #F3DFE2; padding: 42px 7%; color: #542333; }
+    .words-intro h3 { font: normal clamp(25px, 3.5vw, 36px)/1.2 Georgia, serif; max-width: 650px; margin-bottom: 12px; }
+    .words-intro p { max-width: 620px; color: #542333; }
+    .words-section .post-grid, .words-section .empty-posts { margin: 0; padding: 38px 7% 55px; background: var(--cream); }
+    @media (max-width: 750px) { .words-heading { padding: 55px 7% 42px; } .words-intro { padding: 35px 7%; } }
+
   </style>
 </head>
 <body>
@@ -208,10 +221,17 @@
       </div>
     </section>
 
-    <section id="words">
-      <p class="eyebrow">02 / The journal</p>
-      <h2 class="section-heading">Words & Thoughts</h2>
-      <p class="section-intro">Reflections, observations, writing and the occasional thought I just need to put into words. A home for ideas as they come.</p>
+    <section id="words" class="words-section">
+      <div class="words-heading">
+        <p class="eyebrow">02 / The journal</p>
+        <h2 class="section-heading">Words & Thoughts</h2>
+        <p class="words-tagline">Notes from my mind, moments from my life.</p>
+        <p class="words-topics">Reflections · Poetry · Personal essays · Everyday thoughts</p>
+      </div>
+      <div class="words-intro">
+        <h3>Some thoughts deserve a place beyond the mind.</h3>
+        <p>A collection of words, reflections, observations and little pieces of life worth putting into writing.</p>
+      </div>
     </section>
 
     <section id="life" style="background:#dce5ec;">
