@@ -36,19 +36,19 @@ function readSettings() {
 }
 function applySettings(html, s) {
   const value = (key, fallback) => esc(s[key] == null ? fallback : s[key]);
-  html = html.replace(/<p class="eyebrow">Fashion · Writing · Life · Creativity<\\/p>/, '<p class="eyebrow">' + value("hero_eyebrow", "Fashion · Writing · Life · Creativity") + '</p>');
-  html = html.replace(/<h1>A little space for <span>everything<\\/span> that makes me\\.<\\/h1>/, '<h1>' + value("hero_title_before", "A little space for ") + '<span>' + value("hero_title_highlight", "everything") + '</span>' + value("hero_title_after", " that makes me.") + '</h1>');
-  html = html.replace(/<p class="intro">[\\s\\S]*?<\\/p>/, '<p class="intro">' + value("hero_intro", "Welcome to my corner of the internet — a collection of style, thoughts, experiences and the things that inspire me along the way.") + '</p>');
-  html = html.replace(/<h2 class="section-heading">Words &amp; Thoughts<\\/h2>/, '<h2 class="section-heading">' + value("words_title", "Words & Thoughts") + '</h2>');
-  html = html.replace(/<p class="words-tagline">[\\s\\S]*?<\\/p>/, '<p class="words-tagline">' + value("words_tagline", "Notes from my mind, moments from my life.") + '</p>');
-  html = html.replace(/<h3>Some thoughts deserve a place beyond the mind\\.<\\/h3>/, '<h3>' + value("words_intro_heading", "Some thoughts deserve a place beyond the mind.") + '</h3>');
-  html = html.replace(/(<div class="words-intro">\\s*<h3>[\\s\\S]*?<\\/h3>\\s*)<p>[\\s\\S]*?<\\/p>/, '$1<p>' + value("words_intro_text", "A collection of words, reflections, observations and little pieces of life worth putting into writing.") + '</p>');
-  html = html.replace(/<p>I'm Elizabeth — a curious mind with an interest in fashion, storytelling, creativity and the many layers of everyday life\\.<\\/p>/, '<p>' + value("about_intro", "I'm Elizabeth — a curious mind with an interest in fashion, storytelling, creativity and the many layers of everyday life.") + '</p>');
+  html = html.replace(/<p class="eyebrow">Fashion · Writing · Life · Creativity<\/p>/, '<p class="eyebrow">' + value("hero_eyebrow", "Fashion · Writing · Life · Creativity") + '</p>');
+  html = html.replace(/<h1>A little space for <span>everything<\/span> that makes me\.<\/h1>/, '<h1>' + value("hero_title_before", "A little space for ") + '<span>' + value("hero_title_highlight", "everything") + '</span>' + value("hero_title_after", " that makes me.") + '</h1>');
+  html = html.replace(/<p class="intro">[\s\S]*?<\/p>/, '<p class="intro">' + value("hero_intro", "Welcome to my corner of the internet — a collection of style, thoughts, experiences and the things that inspire me along the way.") + '</p>');
+  html = html.replace(/<h2 class="section-heading">Words &amp; Thoughts<\/h2>/, '<h2 class="section-heading">' + value("words_title", "Words & Thoughts") + '</h2>');
+  html = html.replace(/<p class="words-tagline">[\s\S]*?<\/p>/, '<p class="words-tagline">' + value("words_tagline", "Notes from my mind, moments from my life.") + '</p>');
+  html = html.replace(/<h3>Some thoughts deserve a place beyond the mind\.<\/h3>/, '<h3>' + value("words_intro_heading", "Some thoughts deserve a place beyond the mind.") + '</h3>');
+  html = html.replace(/(<div class="words-intro">\s*<h3>[\s\S]*?<\/h3>\s*)<p>[\s\S]*?<\/p>/, '$1<p>' + value("words_intro_text", "A collection of words, reflections, observations and little pieces of life worth putting into writing.") + '</p>');
+  html = html.replace(/<p>I'm Elizabeth — a curious mind with an interest in fashion, storytelling, creativity and the many layers of everyday life\.<\/p>/, '<p>' + value("about_intro", "I'm Elizabeth — a curious mind with an interest in fashion, storytelling, creativity and the many layers of everyday life.") + '</p>');
   const css = ':root{--cream:' + value("page_background", "#f8f5ef") + ';--ink:' + value("text_colour", "#252525") + ';--coral:' + value("accent_colour", "#e97860") + '} .words-heading{background:' + value("words_heading_background", "#722F42") + '} .words-intro{background:' + value("words_intro_background", "#F3DFE2") + '}';
   html = html.replace("</style>", css + "</style>");
   if (s.hero_image) {
     html = html.replace('<div class="hero-art">', '<div class="hero-art has-uploaded-image" style="background-image:url(\'' + value("hero_image", "") + '\');background-size:cover;background-position:center">');
-    html = html.replace(/<div>Curious mind\\.<br>Creative spirit\\.<\\/div>/, '');
+    html = html.replace(/<div>Curious mind\.<br>Creative spirit\.<\/div>/, '');
   }
   return html;
 }
