@@ -22,3 +22,28 @@ collections:
       - { label: "Featured Image", name: "thumbnail", widget: "image", required: false }
       - { label: "Category", name: "category", widget: "select", options: ["Style & Fashion", "Words & Thoughts", "Life & Beyond"] }
       - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "site_settings"
+    label: "Website Settings"
+    files:
+      - label: "Homepage"
+        name: "homepage"
+        file: "content/settings/homepage.json"
+        format: "json"
+        fields:
+          - { label: "Hero small heading", name: "hero_eyebrow", widget: "string" }
+          - { label: "Hero title (before highlighted words)", name: "hero_title_before", widget: "string" }
+          - { label: "Hero highlighted words", name: "hero_title_highlight", widget: "string" }
+          - { label: "Hero title (after highlighted words)", name: "hero_title_after", widget: "string" }
+          - { label: "Hero introduction", name: "hero_intro", widget: "text" }
+          - { label: "Hero image", name: "hero_image", widget: "image", required: false }
+          - { label: "Page background colour", name: "page_background", widget: "color" }
+          - { label: "Main text colour", name: "text_colour", widget: "color" }
+          - { label: "Accent colour", name: "accent_colour", widget: "color" }
+          - { label: "Words section heading background", name: "words_heading_background", widget: "color" }
+          - { label: "Words section intro background", name: "words_intro_background", widget: "color" }
+          - { label: "Words section title", name: "words_title", widget: "string" }
+          - { label: "Words section tagline", name: "words_tagline", widget: "string" }
+          - { label: "Words introduction heading", name: "words_intro_heading", widget: "string" }
+          - { label: "Words introduction text", name: "words_intro_text", widget: "text" }
+          - { label: "About introduction", name: "about_intro", widget: "text" }
